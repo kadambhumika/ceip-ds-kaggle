@@ -1,0 +1,14 @@
+# Kaggle Data Files
+*.parquet
+*.csv
+
+# Model predictions and cache
+*.npy
+catboost_info/
+__pycache__/
+
+# Python
+*.pyc
+.env
+.venv/
+venv/
